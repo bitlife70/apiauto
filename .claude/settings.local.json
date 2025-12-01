@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm --version:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(npm run build:*)",
+      "Bash(python -m uvicorn:*)",
+      "Bash(npm run dev:*)",
+      "Bash(dir:*)",
+      "Bash(start http://localhost:5174)",
+      "Bash(curl:*)",
+      "Bash(python:*)",
+      "Bash(del \"C:\\Users\\User\\projects\\autoapi\\backend\\autoapi.db\")",
+      "Bash(find:*)",
+      "Bash(tree:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(git remote add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
